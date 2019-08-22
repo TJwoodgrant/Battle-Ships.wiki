@@ -21,7 +21,7 @@
 
 
 
-![Game Flow](Screen Shot 2019-08-22 at 1.55.11 pm)
+![](https://liveswinburneeduau-my.sharepoint.com/:i:/g/personal/101632129_student_swin_edu_au/EX14qEr8F9VPs0LkkvOedy4Bk7aXJ28Tq1E1Ne2IpohBhA?e=ydyhWg)
 
 
 Show the basic screens of the game and how a player can get between each.
