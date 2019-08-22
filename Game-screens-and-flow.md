@@ -21,7 +21,7 @@
 
 
 
-![tftgtgtg ](https://liveswinburneeduau-my.sharepoint.com/personal/101632129_student_swin_edu_au/Documents/Screen%20Shot%202019-08-22%20at%201.55.11%20pm.png)
+[https://liveswinburneeduau-my.sharepoint.com/personal/101632129_student_swin_edu_au/Documents/Screen%20Shot%202019-08-22%20at%201.55.11%20pm.png](https://liveswinburneeduau-my.sharepoint.com/personal/101632129_student_swin_edu_au/Documents/Screen%20Shot%202019-08-22%20at%201.55.11%20pm.png)
 
 Show the basic screens of the game and how a player can get between each.
 For example, show the intro/splash screen, main menu, options, in-game, high-
