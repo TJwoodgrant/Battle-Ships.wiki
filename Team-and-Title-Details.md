@@ -3,5 +3,5 @@
 * Thomas Wood-Grant 
 * Matt Coulter
 * Meet Patel 
-* Thaceu Zaathang 
+* Tha Ceu Lian Zaa Thang 
 * Cameron Juhasz 
