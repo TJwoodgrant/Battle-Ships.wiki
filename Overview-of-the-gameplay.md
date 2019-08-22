@@ -1,4 +1,4 @@
-### A very short description of the story
+### Description of the story
 * Our team has converted the popular tabletop board game "Battle Ships" into a Video game. The players find themselves in the open waters, a battlefield for large warships. The player has one objective, sink the opponent's ships before they sink yours.   
 ### Target platform 
 * We are targeting Players whom enjoy strategy turn based video games. They may be well acquainted with the table top game, and looking for a more accessible version that can be played on PC.   
