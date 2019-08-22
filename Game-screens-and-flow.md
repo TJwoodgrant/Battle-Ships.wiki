@@ -17,6 +17,3 @@ For example, show the intro/splash screen, main menu, options, in-game, high-
 score, closing credits, etc.
 
 
-
-
- - loading screen
