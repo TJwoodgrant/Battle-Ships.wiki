@@ -16,7 +16,7 @@
 ## Control Screen
 ![Control Screen](https://www.mobygames.com/images/shots/l/961229-battleship-playstation-4-screenshot-gameplay-controls.jpg)
 
-##Enemy Ship Hit
+## Enemy Ship Hit
 ![Enemy ship has been hit](https://www.mobygames.com/images/shots/l/961236-battleship-playstation-4-screenshot-enemy-ship-has-been-hit.jpg)
 
 
