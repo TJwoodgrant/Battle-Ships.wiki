@@ -21,6 +21,9 @@
 
 
 
+![Game Flow](Screen Shot 2019-08-22 at 1.55.11 pm)
+
+
 Show the basic screens of the game and how a player can get between each.
 For example, show the intro/splash screen, main menu, options, in-game, high-
 score, closing credits, etc.
