@@ -5,3 +5,5 @@ score, closing credits, etc.
 https://www.darkstation.com/reviews/battleship - intro/splash
 
 https://www.mobygames.com/images/shots/l/961227-battleship-playstation-4-screenshot-main-menu.jpg - main menu
+
+https://www.mobygames.com/images/shots/l/961234-battleship-playstation-4-screenshot-loading-screen.jpg - loading screen
