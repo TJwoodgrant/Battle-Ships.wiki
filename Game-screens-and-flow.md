@@ -1,4 +1,4 @@
-Show the basic screens of the game and how a player can get between each.
+![Main Menu](https://www.mobygames.com/images/shots/l/961227-battleship-playstation-4-screenshot-main-menu.jpg)Show the basic screens of the game and how a player can get between each.
 For example, show the intro/splash screen, main menu, options, in-game, high-
 score, closing credits, etc.
 
