@@ -1,6 +1,6 @@
-The assets required for the Battle-Ship game are the images/icons of the different kinds of ships, planes and graphic icons for volume buttons, exit buttons, replay buttons, grid, crosses etc. UI purposes there will be different background images used for certain areas like menus, in game display, enemy panel, progress bar, score panel etc. The audio files required are sounds for explosions, missing targets, setting targets, victory, defeat, fire, radar sounds and more.
+_**The assets required for the Battle-Ship game are as listed below:**_
 
-### Images/Icons
+### Images & Icons
 ***
 * Bacground Images
 * Missiles
@@ -18,7 +18,7 @@ The assets required for the Battle-Ship game are the images/icons of the differe
 * Occupied areas
 * Water Background
 
-Sounds
+### Sounds & Effects
 ***
 * Background Music
 * Time Ticking
