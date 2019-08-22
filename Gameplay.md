@@ -1,10 +1,15 @@
 
 The game operates on a grid, which simulates an ocean. Each player has two grids: one for your ships and one for guessing the other ships. On the ship grid at the beginning of the game, each player (2 players max.) will place their 5 ships onto the grid. The ships given to each player are the following:
 •	1x Carrier, size: 5
+
 •	1x Battleship, size 4
+
 •	1x Destroyer, size 3
+
 •	1x Submarine, size 3
+
 •	1x Patrol Boat, size 2
+
 
 After the ships have been placed, the game begins.
 
