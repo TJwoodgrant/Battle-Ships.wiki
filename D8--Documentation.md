@@ -1,0 +1,1 @@
+build.sh documentation is well document from start of the code to the end. The document is useful because it easy to locate where each section is what is it for. Like src dictionary, path, the compiler. It tells what version is needed to run the program and the code are there for different version of SDL for windows.  
