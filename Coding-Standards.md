@@ -8,11 +8,6 @@ Object Initializers will be used:
 
 NOT: 
 
-`Class Variable = new Class(); 
+`Class Variable = new Class(); Variable.Name = "Name";` 
 
-Variable.Name = "Name";` 
-
-YES: Class Variable = new Class
-     {
-         Name = "Name";
-     }
+YES: `Class Variable = new Class {Name = "Name"; }`
