@@ -8,6 +8,7 @@ Errors:
 - when they get a hit they are gettting a second shot (not sure if error or is actually a rule)
 - Our hit on their ship does not always show up as red
 - Calculation of scores
+- When putting in your initials for the score, it only displays 2 for what you have written
 
 
 
