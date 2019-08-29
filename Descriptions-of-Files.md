@@ -1,6 +1,7 @@
-The BattleShips Repository contains a number of important files. 
-Bin File
-Lib File
+The BattleShips Repository contains a number of important files.
+These Include:  
+* Bin File
+* Lib File
 * Resources File
   * Contains resources for the Game (For example: Ship Models, Sounds, Background)
 * Src File
