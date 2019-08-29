@@ -1,14 +1,12 @@
-    +---bin
-
-    +---lib
-    
-    +---Resources
-
-    +---src
-.gitignore
-build.sh
-clean.sh
-contributors.txt
-out.log
-README.md
-run.sh
+The BattleShips Repository contains a number of important files. 
+Bin File
+Lib File
+Resources File
+Src File
+tmp File
+Build.Sh 
+* The Build.sh file opens a Shell Script that builds the BattleShip Game from the repository. 
+Clean.sh
+* The clean.sh File is responsible for clearing existing game data ensuring that when a new game starts it is from a clean state 
+Run.Sh
+* The Run.Sh file opens a shell script that will run the main game as long as the Build.sh file has been run prior
