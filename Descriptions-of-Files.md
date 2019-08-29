@@ -2,7 +2,9 @@ The BattleShips Repository contains a number of important files.
 Bin File
 Lib File
 Resources File
+* Contains resources for the Game (For example: Ship Models, Sounds, Background)
 Src File
+* Contains the Source Files for the Battle-Ships Games
 tmp File
 Build.Sh 
 * The Build.sh file opens a Shell Script that builds the BattleShip Game from the repository. 
