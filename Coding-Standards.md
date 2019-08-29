@@ -7,9 +7,12 @@ When declaring private variables, an "_" will be used. i.e "_variable". Public v
 Object Initializers will be used:
 
 NOT: Class Variable = new Class();
-     Variable.Name = "Name";
+     
+Variable.Name = "Name";
 
 YES: Class Variable = new Class
      {
+
          Name = "Name";
+
      }
