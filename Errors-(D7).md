@@ -9,6 +9,7 @@ Errors:
 - Our hit on their ship does not always show up as red
 - Calculation of scores
 - When putting in your initials for the score, it only displays 2 for what you have written
+- Pressing [x] to close the windows doesn't work when the program is waiting for you to submit your initials
 
 Testing Notes:
 - Beating hard got 59
