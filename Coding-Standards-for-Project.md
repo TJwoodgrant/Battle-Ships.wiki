@@ -8,3 +8,5 @@ When declaring private variables, an "_" will be used. i.e "_variable". Public v
 
 Curly brackets will be vertically aligned. 
 
+
+Avoid using abbreviations within variables names. i.e "UserGroup" instead of "usrGrp"
