@@ -20,3 +20,8 @@ int16 lastIndex;
 
 
 Declare all member variables at the start of a class. 
+
+
+organize namespaces with a clearly defined structure
+eg. 
+namespace Company.Product.Module.SubModule
