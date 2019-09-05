@@ -17,3 +17,6 @@ int lastIndex;
 not: 
 String firstname;
 int16 lastIndex;
+
+
+Declare all member variables at the start of a class. 
