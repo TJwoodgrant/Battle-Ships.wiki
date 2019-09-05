@@ -1,6 +1,7 @@
 The BattleShips Repository contains a number of important files.
 These Include:  
 * Bin File
+  * The Bin File (abbreviation for binary) contains executable files responsible for running the program.
 * Lib File
 * Resources File
   * Contains resources for the Game (For example: Ship Models, Sounds, Background)
