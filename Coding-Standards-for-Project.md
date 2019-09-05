@@ -10,3 +10,10 @@ Curly brackets will be vertically aligned.
 
 
 Avoid using abbreviations within variables names. i.e "UserGroup" instead of "usrGrp"
+
+Use predefined type names instead of system type names like Int16, Single, UInt64, etc
+eg. string firstName;
+int lastIndex;
+not: 
+String firstname;
+int16 lastIndex;
